@@ -1,0 +1,26 @@
+# Graphify — caché temporal y sidecars locales
+# (Se versionan graphify-out/graph.json, GRAPH_REPORT.md, graph.html y wiki/)
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/.needs_update
+graphify-out/*.tmp
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+*.lnk
+
+# Archivos temporales de edición y Office (Word/PowerPoint/Excel)
+~$*
+*.tmp
+*.bak
+*.swp
+*~
+
+# Entornos y caché de Python / herramientas
+__pycache__/
+*.py[cod]
+.venv/
+.env
