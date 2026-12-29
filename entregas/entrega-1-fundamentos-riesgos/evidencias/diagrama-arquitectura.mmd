@@ -1,0 +1,49 @@
+%% Caso académico simulado y sanitizado — Unidad Educativa Particular FRANZ DC SCHOOL
+%% Sin contraseñas, datos personales, cédulas, IPs internas ni planos reales.
+flowchart TB
+  subgraph EXT["Internet / Nube (Perímetro Externo)"]
+    direction LR
+    ISP["Enlace a Internet<br/>(ISP simulado)"]
+    FW["Firewall / Gateway<br/>(simulado · ACL + filtrado)"]
+    CLOUD["Servicios Académicos / Nube<br/>(correo y plataforma externa)"]
+  end
+
+  subgraph CORE["Zona Interna / DMZ Lógica (Servidores y Controles)"]
+    direction TB
+    SW["Switch Core + VLANs<br/>(segmentación y port security)"]
+    APP["App Web Académica<br/>(HTTPS · portal institucional)"]
+    DB["BD Calificaciones / Registros<br/>(RBAC · mínimo privilegio)"]
+    SRV["Servidor Archivos & Backup<br/>(respaldo 3-2-1 aislado)"]
+    IAM["Auth / SSO + MFA<br/>(propuesto · control de sesiones)"]
+    LOGS["Registro de Eventos / Logs<br/>(propuesto · monitoreo central)"]
+  end
+
+  subgraph LAN["Redes Segmentadas, Áreas y Usuarios"]
+    direction LR
+    VLAN_ADM["VLAN Admin / Secretaría<br/>(PCs + EDR · acceso restringido)"]
+    VLAN_LAB["VLAN Lab Robótica & Docentes<br/>(equipos de aula y docencia)"]
+    WLAN_STU["WLAN Estudiantes / Visitas<br/>(aislada · WPA2/WPA3 · sin WPS)"]
+  end
+
+  ISP <--> FW
+  CLOUD <--> FW
+  FW <--> SW
+  SW --> APP
+  SW --> DB
+  SW --> SRV
+  SW --> IAM
+  SW --> LOGS
+  APP -.->|"Consultas preparadas"| DB
+  APP -.->|"Autenticación"| IAM
+  SW --> VLAN_ADM
+  SW --> VLAN_LAB
+  SW --> WLAN_STU
+
+  classDef ext fill:#EBF5FF,stroke:#2563EB,stroke-width:2px,color:#0F172A;
+  classDef sec fill:#FEF3C7,stroke:#D97706,stroke-width:2px,color:#0F172A;
+  classDef core fill:#ECFDF5,stroke:#059669,stroke-width:2px,color:#0F172A;
+  classDef net fill:#F3E8FF,stroke:#7C3AED,stroke-width:2px,color:#0F172A;
+  class ISP,CLOUD ext;
+  class FW,IAM,LOGS sec;
+  class SW,APP,DB,SRV core;
+  class VLAN_ADM,VLAN_LAB,WLAN_STU net;
