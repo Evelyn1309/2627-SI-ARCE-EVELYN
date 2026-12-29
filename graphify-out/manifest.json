@@ -6,10 +6,10 @@
     "semantic_hash": "2e1272f0dfc9536e25a91e2abdde9929"
   },
   "entregas/entrega-1-fundamentos-riesgos/README.md": {
-    "mtime": 1797812054.645485,
-    "seen": 1797813507.4565578,
-    "ast_hash": "ffeb669100b9f39319babb8bdf68d1d8",
-    "semantic_hash": "ffeb669100b9f39319babb8bdf68d1d8"
+    "mtime": 1798504799.8254511,
+    "seen": 1798505017.929635,
+    "ast_hash": "47ac6cfd64d9a8943c84fd66ec63797f",
+    "semantic_hash": ""
   },
   "entregas/entrega-2-seguridad-web/README.md": {
     "mtime": 1797812054.798231,
@@ -34,5 +34,35 @@
     "seen": 1797813507.456588,
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  },
+  "entregas/entrega-1-fundamentos-riesgos/guion-video/guion-cronometrado.md": {
+    "mtime": 1797815358.1080275,
+    "seen": 1798505017.9296517,
+    "ast_hash": "e50dc8c6d72c73faac6cd81826f4efa0",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-1-fundamentos-riesgos/presentacion/presentacion-entrega-1.md": {
+    "mtime": 1798497193.6765895,
+    "seen": 1798505017.9296627,
+    "ast_hash": "5f3740840264f8c4f594d45557c4d5c5",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-1-fundamentos-riesgos/documento/S.E.1.pdf": {
+    "mtime": 1797816930.6652446,
+    "seen": 1798505017.929709,
+    "ast_hash": "e0a1011472f96728ca24df10ef1c70fa",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-1-fundamentos-riesgos/presentacion/Esquema Integral de Seguridad Inform\u00e1tica \u2014 Entrega 1 (FRANZ DC SCHOOL).pdf": {
+    "mtime": 1797818497.1177495,
+    "seen": 1798505017.9297235,
+    "ast_hash": "a3bb51a65685219d941bca3e94d98096",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-1-fundamentos-riesgos/evidencias/diagrama-arquitectura.png": {
+    "mtime": 1797815072.2518568,
+    "seen": 1798505017.929742,
+    "ast_hash": "197ccc95c94e9b4cc9dd1a3a05b27812",
+    "semantic_hash": ""
   }
 }

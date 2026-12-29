@@ -43,3 +43,6 @@ Entrega parcial e incremental correspondiente al **Bloque 1** de la [Guía de Pr
 ## Criterio incremental y dependencias
 - **Depende de:** Definición de la empresa/organización (real o ficticia) y modalidad de trabajo (individual o grupo ≤ 3).
 - **Alimenta a:** Entregas 2, 3 y 4 (el escenario, los activos y la matriz de riesgos definidos aquí serán la base para todo el proyecto).
+
+## Enlace del video 
+https://ueaeduec-my.sharepoint.com/:v:/r/personal/eg_arceb_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Feg_arceb_uea_edu_ec%2FDocuments%2FEsquema%20Integral%20de%20Seguridad%20Inform%C3%A1tica%20%E2%80%94%20Entrega%201%20(FRANZ%20DC%20SCHOOL).mp4&share=cQrjlBYACc3JQpu_R1prLp-zEgUD5UeS-BKcaDbm0sRAxMGsXQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0

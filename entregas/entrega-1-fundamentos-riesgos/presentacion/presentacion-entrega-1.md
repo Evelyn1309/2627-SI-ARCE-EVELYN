@@ -5,12 +5,7 @@ title: "Entrega 1 — Fundamentos y Riesgos | FRANZ DC SCHOOL"
 description: "Esquema base de 10 diapositivas para la exposición de la Entrega 1 (UEA-L-UFPTI-015)"
 ---
 
-<!--
-  ARCHIVO BASE DE PRESENTACIÓN — ENTREGA 1 (10 DIAPOSITIVAS)
-  Caso: Unidad Educativa Particular FRANZ DC SCHOOL (escenario académico simulado y sanitizado)
-  Uso: Compatible con Marp (exportar a PPTX/PDF) o como guía directa para PowerPoint / Canva / Google Slides.
-  Nota ética: Sin contraseñas, datos personales, cédulas, IPs internas, correos ni planos reales.
--->
+
 
 # Diapositiva 1 — Portada
 
@@ -20,8 +15,8 @@ description: "Esquema base de 10 diapositivas para la exposición de la Entrega 
 - **Asignatura:** Seguridad Informática (`UEA-L-UFPTI-015`) — Universidad Estatal Amazónica (UEA)
 - **Práctica:** Guía de Prácticas #01 — Bloque 1 (Fases 1, 2 y 3)
 - **Institución del caso:** Unidad Educativa Particular **FRANZ DC SCHOOL** *(escenario académico simulado y sanitizado)*
-- **Expositor(a) / Grupo:** `[Nombre del estudiante o integrantes — máx. 3]`
-- **Periodo / Fecha:** `[Periodo académico · Fecha]`
+- **Expositor(a) / Grupo:** `Evelyn Arce`
+- **Periodo / Fecha:** `2026-2027`
 
 > **Recurso visual sugerido:** Fondo sobrio azul oscuro (`#0F172A`), logotipo UEA, insignia en ámbar: *"Escenario simulado y sanitizado — sin datos reales"*.
 >
@@ -37,7 +32,7 @@ description: "Esquema base de 10 diapositivas para la exposición de la Entrega 
 | :--- | :--- |
 | **Actividad principal** | Servicios de educación particular y gestión académica/administrativa |
 | **Áreas principales** | Rectorado / Administración, Secretaría, Docentes / Lab de Robótica, Estudiantes / Visitas |
-| **Usuarios estimados** | `[Definir rango aproximado referencial, sin listas ni nombres reales]` |
+| **Usuarios estimados** | `50` |
 | **Servicios y sistemas** | App web académica (HTTPS), BD de calificaciones/registros, archivos y respaldos, servicios en la nube |
 | **Conectividad** | Enlace a Internet (ISP simulado), Firewall perimetral, Switch Core con VLANs y WLAN aislada |
 | **Necesidad clave** | Proteger información académica sensible y sostener la continuidad de los servicios |
